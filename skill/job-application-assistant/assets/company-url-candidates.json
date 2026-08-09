@@ -1,0 +1,1880 @@
+[
+  {
+    "company_id": "CL-001",
+    "company": "腾讯控股",
+    "candidates": [
+      {
+        "company": "腾讯",
+        "url": "https://join.qq.com/post.html?query=p_1",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "腾讯",
+        "url": "https://join.qq.com/post.html?query=p_2,b_14129",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "Tencent",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Tencent",
+        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Tencent",
+        "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-002",
+    "company": "阿里巴巴集团",
+    "candidates": [
+      {
+        "company": "阿里巴巴",
+        "url": "https://talent.alibaba.com/campus/position-list?campusType=graduate",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "阿里巴巴",
+        "url": "https://talent.alibaba.com/campus/position-list?campusType=internship",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-003",
+    "company": "百度",
+    "candidates": [
+      {
+        "company": "百度",
+        "url": "https://talent.baidu.com/jobs/list",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-004",
+    "company": "京东集团",
+    "candidates": [
+      {
+        "company": "京东",
+        "url": "https://campus.jd.com/#/jobs",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-005",
+    "company": "网易",
+    "candidates": [
+      {
+        "company": "网易",
+        "url": "https://game.campus.163.com/position",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "网易",
+        "url": "https://leihuo.163.com/campus/#/intern",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-006",
+    "company": "美团",
+    "candidates": [
+      {
+        "company": "美团",
+        "url": "https://zhaopin.meituan.com/web/campus",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-007",
+    "company": "小米集团",
+    "candidates": [
+      {
+        "company": "小米",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/campus/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "小米",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/internship/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "小米",
+        "url": "https://xiaomi.jobs.f.mioffice.cn/internship/?keywords=&category=&location=&project=7194746444959334509&type=&job_hot_flag=&current=1&limit=10&functionCategory=&tag=",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-008",
+    "company": "拼多多",
+    "candidates": [
+      {
+        "company": "拼多多",
+        "url": "https://careers.pddglobalhr.com/campus/grad",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "拼多多",
+        "url": "https://careers.pddglobalhr.net/campus",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-009",
+    "company": "快手",
+    "candidates": [
+      {
+        "company": "快手",
+        "url": "https://campus.kuaishou.cn/#/campus/index",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-010",
+    "company": "携程集团",
+    "candidates": [
+      {
+        "company": "携程",
+        "url": "https://app.mokahr.com/su/qnjubz",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-011",
+    "company": "哔哩哔哩",
+    "candidates": [
+      {
+        "company": "哔哩哔哩",
+        "url": "https://jobs.bilibili.com/campus/positions?type=1",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "哔哩哔哩",
+        "url": "https://jobs.bilibili.com/campus/positions?type=0",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-016",
+    "company": "金山软件",
+    "candidates": [
+      {
+        "company": "金山软件",
+        "url": "https://join.wps.cn/campus-recruitment/wps/41436#/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "金山软件",
+        "url": "https://app.mokahr.com/campus-recruitment/wps/41436#/jobs?project%5B0%5D=100074177&page=1&anchorName=jobsList",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-050",
+    "company": "蔚来",
+    "candidates": [
+      {
+        "company": "蔚来",
+        "url": "https://nio.jobs.feishu.cn/campus/position/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "蔚来",
+        "url": "https://nio.jobs.feishu.cn/intern/position/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "CL-090",
+    "company": "招商银行",
+    "candidates": [
+      {
+        "company": "招商银行",
+        "url": "https://career.cmbchina.com/positionlist",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-001",
+    "company": "Microsoft",
+    "candidates": [
+      {
+        "company": "微软",
+        "url": "https://jobs.careers.microsoft.com/global/en/search?lc=China&lc=Hong%20Kong%20SAR&lc=Taiwan&exp=Students%20and%20graduates&et=Graduate&l=en_us&pg=1&pgSz=20&o=Relevance&flt=true",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "微软",
+        "url": "https://jobs.careers.microsoft.com/global/en/search?lc=China&lc=Hong%20Kong%20SAR&lc=Taiwan&exp=Students%20and%20graduates&et=Internship&l=en_us&pg=1&pgSz=20&o=Relevance&flt=true",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "Microsoft",
+        "url": "https://apply.careers.microsoft.com/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-002",
+    "company": "Google",
+    "candidates": [
+      {
+        "company": "Google",
+        "url": "https://www.google.com/about/careers/applications/jobs/results/?location=China",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-003",
+    "company": "Amazon Web Services",
+    "candidates": [
+      {
+        "company": "Amazon Web Services",
+        "url": "https://www.amazon.jobs/en/teams/amazon-web-services",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-004",
+    "company": "Apple",
+    "candidates": [
+      {
+        "company": "苹果",
+        "url": "https://jobs.apple.com/zh-cn/search?location=china-mainland",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-005",
+    "company": "IBM",
+    "candidates": [
+      {
+        "company": "IBM",
+        "url": "https://careers.ibm.com/job/search",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-006",
+    "company": "Oracle",
+    "candidates": [
+      {
+        "company": "Oracle",
+        "url": "https://careers.oracle.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-007",
+    "company": "SAP",
+    "candidates": [
+      {
+        "company": "SAP",
+        "url": "https://jobs.sap.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-008",
+    "company": "Salesforce",
+    "candidates": [
+      {
+        "company": "Salesforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Salesforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Salesforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Salesforce_Research",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Salesforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "salesforce",
+        "url": "https://salesforce.wd12.myworkdayjobs.com/mulesoft_careersite",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-009",
+    "company": "Adobe",
+    "candidates": [
+      {
+        "company": "Adobe",
+        "url": "https://careers.adobe.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Adobe",
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-010",
+    "company": "Cisco",
+    "candidates": [
+      {
+        "company": "Cisco",
+        "url": "https://careers.cisco.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Cisco",
+        "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-011",
+    "company": "Intel",
+    "candidates": [
+      {
+        "company": "英特尔",
+        "url": "https://chinacampus.jobs.intel.cn/",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "Intel",
+        "url": "https://intel.wd1.myworkdayjobs.com/External",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-012",
+    "company": "AMD",
+    "candidates": [
+      {
+        "company": "AMD",
+        "url": "https://careers.amd.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-013",
+    "company": "NVIDIA",
+    "candidates": [
+      {
+        "company": "NVIDIA",
+        "url": "https://nvidia.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "NVIDIA",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-014",
+    "company": "Qualcomm",
+    "candidates": [
+      {
+        "company": "高通",
+        "url": "https://www.qualcomm.cn/company/careers",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "Qualcomm",
+        "url": "https://qualcomm.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-015",
+    "company": "Broadcom",
+    "candidates": [
+      {
+        "company": "broadcom",
+        "url": "https://broadcom.wd1.myworkdayjobs.com/external_career",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-016",
+    "company": "Texas Instruments",
+    "candidates": [
+      {
+        "company": "Texas Instruments",
+        "url": "https://careers.ti.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-017",
+    "company": "Analog Devices",
+    "candidates": [
+      {
+        "company": "Analog Devices",
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-018",
+    "company": "NXP Semiconductors",
+    "candidates": [
+      {
+        "company": "NXP Semiconductors",
+        "url": "https://nxp.wd3.myworkdayjobs.com/careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-019",
+    "company": "Infineon Technologies",
+    "candidates": [
+      {
+        "company": "Infineon Technologies",
+        "url": "https://www.infineon.com/cms/en/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-020",
+    "company": "STMicroelectronics",
+    "candidates": [
+      {
+        "company": "STMicroelectronics",
+        "url": "https://stmicroelectronics.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-021",
+    "company": "Micron Technology",
+    "candidates": [
+      {
+        "company": "Micron Technology",
+        "url": "https://micron.wd1.myworkdayjobs.com/External",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-022",
+    "company": "Samsung Electronics",
+    "candidates": [
+      {
+        "company": "Samsung Electronics",
+        "url": "https://www.samsungcareers.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-023",
+    "company": "SK hynix",
+    "candidates": [
+      {
+        "company": "SK hynix",
+        "url": "https://job-boards.greenhouse.io/skhynixamerica",
+        "provider": "greenhouse",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-024",
+    "company": "Sony",
+    "candidates": [
+      {
+        "company": "Sony",
+        "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-025",
+    "company": "Panasonic",
+    "candidates": [
+      {
+        "company": "Panasonic",
+        "url": "https://careers.panasonic.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-026",
+    "company": "Siemens",
+    "candidates": [
+      {
+        "company": "Siemens",
+        "url": "https://jobs.siemens.com/careers",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-027",
+    "company": "Schneider Electric",
+    "candidates": [
+      {
+        "company": "Schneider Electric",
+        "url": "https://www.se.com/ww/en/about-us/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-028",
+    "company": "ABB",
+    "candidates": [
+      {
+        "company": "ABB",
+        "url": "https://careers.abb/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "ABB",
+        "url": "https://abb.wd3.myworkdayjobs.com/external_career_page",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-029",
+    "company": "Bosch",
+    "candidates": [
+      {
+        "company": "Bosch",
+        "url": "https://www.bosch.com/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-030",
+    "company": "Honeywell",
+    "candidates": [
+      {
+        "company": "Honeywell",
+        "url": "https://careers.honeywell.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-031",
+    "company": "Emerson",
+    "candidates": [
+      {
+        "company": "Emerson",
+        "url": "https://www.emerson.com/en-us/careers",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      },
+      {
+        "company": "emerson",
+        "url": "https://emerson.wd5.myworkdayjobs.com/emerson_college_ft_faculty",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "emerson",
+        "url": "https://emerson.wd5.myworkdayjobs.com/emerson_college_staff",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-032",
+    "company": "Rockwell Automation",
+    "candidates": [
+      {
+        "company": "Rockwell Automation",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "rockwellautomation",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "rockwellautomation",
+        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/external-ergs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-033",
+    "company": "Eaton",
+    "candidates": [
+      {
+        "company": "Eaton",
+        "url": "https://eaton.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-034",
+    "company": "Johnson Controls",
+    "candidates": [
+      {
+        "company": "Johnson Controls",
+        "url": "https://jci.wd5.myworkdayjobs.com/JCI",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Johnson Controls",
+        "url": "https://jci.wd5.myworkdayjobs.com/JCI_Confidential",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-035",
+    "company": "Philips",
+    "candidates": [
+      {
+        "company": "Philips",
+        "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "philips",
+        "url": "https://philips.wd3.myworkdayjobs.com/internal-job-postings-list-for-philips-contingent-workers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-036",
+    "company": "Medtronic",
+    "candidates": [
+      {
+        "company": "Medtronic",
+        "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Medtronic",
+        "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-037",
+    "company": "Roche",
+    "candidates": [
+      {
+        "company": "Roche",
+        "url": "https://careers.roche.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Roche",
+        "url": "https://roche.wd3.myworkdayjobs.com/roche-ext",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Roche",
+        "url": "https://roche.wd3.myworkdayjobs.com/rog-a2o-gene",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "roche",
+        "url": "https://roche.wd3.myworkdayjobs.com/mysugr-ext",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "roche",
+        "url": "https://roche.wd3.myworkdayjobs.com/rog_conf",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-038",
+    "company": "Novartis",
+    "candidates": [
+      {
+        "company": "Novartis",
+        "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "novartis",
+        "url": "https://novartis.wd3.myworkdayjobs.com/internal_careers_for_acquired_entities",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "novartis",
+        "url": "https://novartis.wd3.myworkdayjobs.com/swissravswitzerlandcareersite",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-039",
+    "company": "Pfizer",
+    "candidates": [
+      {
+        "company": "Pfizer",
+        "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "pfizer",
+        "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-040",
+    "company": "AstraZeneca",
+    "candidates": [
+      {
+        "company": "astrazeneca",
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/emerging-talent",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "AstraZeneca",
+        "url": "https://astrazeneca.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "AstraZeneca",
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "astrazeneca",
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/broadbean_external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-041",
+    "company": "Sanofi",
+    "candidates": [
+      {
+        "company": "Sanofi",
+        "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-042",
+    "company": "GSK",
+    "candidates": [
+      {
+        "company": "GSK",
+        "url": "https://jobs.gsk.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "GSK",
+        "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "gsk",
+        "url": "https://gsk.wd5.myworkdayjobs.com/viiv_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-043",
+    "company": "Bayer",
+    "candidates": [
+      {
+        "company": "Bayer",
+        "url": "https://bayer.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-044",
+    "company": "MSD",
+    "candidates": [
+      {
+        "company": "Merck",
+        "url": "https://jobs.merck.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Merck",
+        "url": "https://msd.wd5.myworkdayjobs.com/searchjobs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-045",
+    "company": "Eli Lilly",
+    "candidates": [
+      {
+        "company": "Eli Lilly",
+        "url": "https://careers.lilly.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-048",
+    "company": "Danaher",
+    "candidates": [
+      {
+        "company": "Danaher",
+        "url": "https://jobs.danaher.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-049",
+    "company": "Thermo Fisher Scientific",
+    "candidates": [
+      {
+        "company": "Thermo Fisher Scientific",
+        "url": "https://jobs.thermofisher.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Thermo Fisher Scientific",
+        "url": "https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-050",
+    "company": "Agilent Technologies",
+    "candidates": [
+      {
+        "company": "Agilent Technologies",
+        "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-051",
+    "company": "Stryker",
+    "candidates": [
+      {
+        "company": "Stryker",
+        "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-052",
+    "company": "Boston Scientific",
+    "candidates": [
+      {
+        "company": "Boston Scientific",
+        "url": "https://bostonscientific.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-053",
+    "company": "Becton Dickinson",
+    "candidates": [
+      {
+        "company": "Becton Dickinson",
+        "url": "https://bdx.wd1.myworkdayjobs.com/US_EARLY_TALENT_SITE",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Becton Dickinson",
+        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Becton Dickinson",
+        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_VIETNAM",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-054",
+    "company": "Johnson & Johnson",
+    "candidates": [
+      {
+        "company": "Johnson & Johnson",
+        "url": "https://jj.wd5.myworkdayjobs.com/JJ",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-055",
+    "company": "Procter & Gamble",
+    "candidates": [
+      {
+        "company": "Procter & Gamble",
+        "url": "https://www.pgcareers.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      },
+      {
+        "company": "Procter & Gamble (P&G)",
+        "url": "https://pg.wd5.myworkdayjobs.com/1000",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-056",
+    "company": "Unilever",
+    "candidates": [
+      {
+        "company": "Unilever",
+        "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "unilever",
+        "url": "https://unilever.wd3.myworkdayjobs.com/tmicc",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "unilever",
+        "url": "https://unilever.wd3.myworkdayjobs.com/uk_temporaryworkersite",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "unilever",
+        "url": "https://unilever.wd3.myworkdayjobs.com/unilever_early_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "unilever",
+        "url": "https://unilever.wd3.myworkdayjobs.com/unilever_vip_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-057",
+    "company": "L'Oréal",
+    "candidates": [
+      {
+        "company": "L'Oréal",
+        "url": "https://careers.loreal.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      },
+      {
+        "company": "L'Oréal",
+        "url": "https://careers.smartrecruiters.com/loral",
+        "provider": "smartrecruiters",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-058",
+    "company": "Nestlé",
+    "candidates": [
+      {
+        "company": "Nestlé",
+        "url": "https://www.nestle.com/jobs",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-059",
+    "company": "Mondelez International",
+    "candidates": [
+      {
+        "company": "Mondelez International",
+        "url": "https://www.mondelezinternational.com/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-060",
+    "company": "Mars",
+    "candidates": [
+      {
+        "company": "Mars",
+        "url": "https://careers.mars.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Mars",
+        "url": "https://mars.wd3.myworkdayjobs.com/external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "mars",
+        "url": "https://mars.wd3.myworkdayjobs.com/bettertogether",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "mars",
+        "url": "https://mars.wd3.myworkdayjobs.com/championpetfoods",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-061",
+    "company": "Coca-Cola",
+    "candidates": [
+      {
+        "company": "Coca-Cola",
+        "url": "https://www.coca-colacompany.com/careers",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-062",
+    "company": "PepsiCo",
+    "candidates": [
+      {
+        "company": "PepsiCo",
+        "url": "https://www.pepsicojobs.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-063",
+    "company": "Nike",
+    "candidates": [
+      {
+        "company": "Nike",
+        "url": "https://nike.wd1.myworkdayjobs.com/nke",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "nike",
+        "url": "https://nike.wd1.myworkdayjobs.com/nke2",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-064",
+    "company": "adidas",
+    "candidates": [
+      {
+        "company": "adidas",
+        "url": "https://careers.adidas-group.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-065",
+    "company": "IKEA",
+    "candidates": [
+      {
+        "company": "IKEA",
+        "url": "https://jobs.ikea.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-067",
+    "company": "Walmart",
+    "candidates": [
+      {
+        "company": "walmart",
+        "url": "https://walmart.wd504.myworkdayjobs.com/walmartexternal",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-068",
+    "company": "Costco",
+    "candidates": [
+      {
+        "company": "Costco",
+        "url": "https://www.costco.com/jobs.html",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-069",
+    "company": "Starbucks",
+    "candidates": [
+      {
+        "company": "Starbucks",
+        "url": "https://apply.starbucks.com/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-070",
+    "company": "McDonald's",
+    "candidates": [
+      {
+        "company": "Mcdonalds",
+        "url": "https://careers.smartrecruiters.com/McDonaldsCorporation",
+        "provider": "smartrecruiters",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-071",
+    "company": "BMW Group",
+    "candidates": [
+      {
+        "company": "BMW Group",
+        "url": "https://www.bmwgroup.jobs/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-072",
+    "company": "Mercedes-Benz",
+    "candidates": [
+      {
+        "company": "Mercedes-Benz",
+        "url": "https://group.mercedes-benz.com/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      },
+      {
+        "company": "Mercedes-Benz",
+        "url": "https://jobs.lever.co/MBRDNA",
+        "provider": "lever",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-073",
+    "company": "Volkswagen Group",
+    "candidates": [
+      {
+        "company": "Volkswagen Group",
+        "url": "https://www.volkswagen-group.com/en/careers-16011",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-074",
+    "company": "Audi",
+    "candidates": [
+      {
+        "company": "Audi",
+        "url": "https://www.audi.com/en/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-075",
+    "company": "Porsche",
+    "candidates": [
+      {
+        "company": "Porsche",
+        "url": "https://jobs.porsche.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-076",
+    "company": "Tesla",
+    "candidates": [
+      {
+        "company": "Tesla",
+        "url": "https://www.tesla.com/careers/search/?country=CN",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-077",
+    "company": "Toyota",
+    "candidates": [
+      {
+        "company": "Toyota",
+        "url": "https://careers.toyota.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "toyota",
+        "url": "https://toyota.wd503.myworkdayjobs.com/tmna",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "toyota",
+        "url": "https://toyota.wd503.myworkdayjobs.com/tlac",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-078",
+    "company": "Honda",
+    "candidates": [
+      {
+        "company": "Honda",
+        "url": "https://careers.honda.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-079",
+    "company": "Nissan",
+    "candidates": [
+      {
+        "company": "Nissan",
+        "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-081",
+    "company": "Volvo Cars",
+    "candidates": [
+      {
+        "company": "Volvo Cars",
+        "url": "https://www.volvocars.com/intl/v/careers",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-082",
+    "company": "Ford",
+    "candidates": [
+      {
+        "company": "Ford",
+        "url": "https://ford.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-083",
+    "company": "General Motors",
+    "candidates": [
+      {
+        "company": "General Motors",
+        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-084",
+    "company": "Continental",
+    "candidates": [
+      {
+        "company": "Continental",
+        "url": "https://careers.smartrecruiters.com/continental",
+        "provider": "smartrecruiters",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-085",
+    "company": "ZF",
+    "candidates": [
+      {
+        "company": "ZF",
+        "url": "https://jobs.zf.com/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-086",
+    "company": "Valeo",
+    "candidates": [
+      {
+        "company": "Valeo",
+        "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "valeo",
+        "url": "https://valeo.wd3.myworkdayjobs.com/spheros_jobs",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-087",
+    "company": "Aptiv",
+    "candidates": [
+      {
+        "company": "Aptiv",
+        "url": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "aptiv",
+        "url": "https://aptiv.wd5.myworkdayjobs.com/versigent_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-088",
+    "company": "Michelin",
+    "candidates": [
+      {
+        "company": "Michelin",
+        "url": "https://michelinhr.wd3.myworkdayjobs.com/Michelin",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-089",
+    "company": "DHL",
+    "candidates": [
+      {
+        "company": "DHL",
+        "url": "https://careers.dhl.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-090",
+    "company": "FedEx",
+    "candidates": [
+      {
+        "company": "fedex",
+        "url": "https://fedex.wd1.myworkdayjobs.com/fcc_external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "fedex",
+        "url": "https://fedex.wd1.myworkdayjobs.com/fdw_eu_external_career_site",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "fedex",
+        "url": "https://fedex.wd1.myworkdayjobs.com/ftn_apac_external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "fedex",
+        "url": "https://fedex.wd1.myworkdayjobs.com/ftn_can_external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "fedex",
+        "url": "https://fedex.wd1.myworkdayjobs.com/ftn_emeia_external",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-091",
+    "company": "Maersk",
+    "candidates": [
+      {
+        "company": "Maersk",
+        "url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "maersk",
+        "url": "https://maersk.wd3.myworkdayjobs.com/maersk_manual",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "maersk",
+        "url": "https://maersk.wd3.myworkdayjobs.com/mci_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "maersk",
+        "url": "https://maersk.wd3.myworkdayjobs.com/pt_careers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "maersk",
+        "url": "https://maersk.wd3.myworkdayjobs.com/damco_ffw",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-092",
+    "company": "UPS",
+    "candidates": [
+      {
+        "company": "UPS",
+        "url": "https://www.jobs-ups.com/",
+        "provider": "phenom",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-093",
+    "company": "HSBC",
+    "candidates": [
+      {
+        "company": "HSBC",
+        "url": "https://hsbc.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-094",
+    "company": "Standard Chartered",
+    "candidates": [
+      {
+        "company": "Standard Chartered",
+        "url": "https://www.sc.com/en/global-careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-095",
+    "company": "Citi",
+    "candidates": [
+      {
+        "company": "Citi",
+        "url": "https://citi.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Citi",
+        "url": "https://citi.wd5.myworkdayjobs.com/2",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Citi",
+        "url": "https://citi.wd5.myworkdayjobs.com/Citi_Early_Careers_Events_Site",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-096",
+    "company": "JPMorgan Chase",
+    "candidates": [
+      {
+        "company": "JPMorgan Chase",
+        "url": "https://careers.jpmorgan.com/global/en/home",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-097",
+    "company": "Goldman Sachs",
+    "candidates": [
+      {
+        "company": "Goldman Sachs",
+        "url": "https://www.goldmansachs.com/careers/",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-098",
+    "company": "Morgan Stanley",
+    "candidates": [
+      {
+        "company": "Morgan Stanley",
+        "url": "https://morganstanley.eightfold.ai/",
+        "provider": "eightfold",
+        "source": "https://github.com/strelov1/freehire"
+      },
+      {
+        "company": "Morgan Stanley",
+        "url": "https://ms.wd5.myworkdayjobs.com/External",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-099",
+    "company": "UBS",
+    "candidates": [
+      {
+        "company": "UBS",
+        "url": "https://www.ubs.com/global/en/careers.html",
+        "provider": "company_domain",
+        "source": "manual_official_seed"
+      }
+    ]
+  },
+  {
+    "company_id": "MF-100",
+    "company": "Accenture",
+    "candidates": [
+      {
+        "company": "Accenture",
+        "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers",
+        "provider": "workday",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-001",
+    "company": "ByteDance",
+    "candidates": [
+      {
+        "company": "字节跳动",
+        "url": "https://jobs.bytedance.com/zh/position",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "字节跳动",
+        "url": "https://juejin.cn/post/7437020309973155849",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      },
+      {
+        "company": "ByteDance",
+        "url": "https://careers.smartrecruiters.com/bytedance",
+        "provider": "smartrecruiters",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-002",
+    "company": "Huawei",
+    "candidates": [
+      {
+        "company": "华为",
+        "url": "https://career.huawei.com/reccampportal/portal5/campus-recruitment.html",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-004",
+    "company": "SHEIN",
+    "candidates": [
+      {
+        "company": "SHEIN",
+        "url": "https://job-boards.greenhouse.io/shein",
+        "provider": "greenhouse",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-005",
+    "company": "Xiaohongshu",
+    "candidates": [
+      {
+        "company": "小红书",
+        "url": "https://job.xiaohongshu.com/campus",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-010",
+    "company": "Lalamove",
+    "candidates": [
+      {
+        "company": "lalamove",
+        "url": "https://jobs.lever.co/lalamove",
+        "provider": "lever",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-026",
+    "company": "HeyGen",
+    "candidates": [
+      {
+        "company": "HeyGen",
+        "url": "https://job-boards.greenhouse.io/heygen",
+        "provider": "greenhouse",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-092",
+    "company": "Zilliz",
+    "candidates": [
+      {
+        "company": "zilliz",
+        "url": "https://jobs.lever.co/zilliz",
+        "provider": "lever",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "UH-100",
+    "company": "PatSnap",
+    "candidates": [
+      {
+        "company": "patsnap",
+        "url": "https://jobs.lever.co/patsnap",
+        "provider": "lever",
+        "source": "https://github.com/strelov1/freehire"
+      }
+    ]
+  },
+  {
+    "company_id": "SO-074",
+    "company": "中国银行",
+    "candidates": [
+      {
+        "company": "中国银行",
+        "url": "https://campus.chinahr.com/pages/2024-boc-spring",
+        "provider": "campus_list",
+        "source": "https://github.com/namewyf/Campus2026"
+      }
+    ]
+  }
+]

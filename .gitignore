@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+node_modules/
+work/
+*.inspect.ndjson
+application-timeline.csv
+candidate-profile.*
+*.resume.pdf
+*.transcript.pdf

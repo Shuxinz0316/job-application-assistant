@@ -1,0 +1,33 @@
+name: Recruiting URL correction
+description: Propose a public recruiting-entry correction with official evidence.
+title: "[URL] "
+labels: [data, url]
+body:
+  - type: input
+    id: company_id
+    attributes:
+      label: Company ID
+      placeholder: CL-001
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Clean recruiting URL
+      description: Do not include login state, user IDs, session tokens, referrals, or tracking parameters.
+    validations:
+      required: true
+  - type: input
+    id: official_evidence
+    attributes:
+      label: Official-company evidence URL
+      description: For an ATS, provide the official company page that links to the ATS identity.
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Region and verification date
+      placeholder: China, 2026-08-08
+    validations:
+      required: true

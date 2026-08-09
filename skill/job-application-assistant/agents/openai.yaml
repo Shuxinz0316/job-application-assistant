@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Application Assistant"
+  short_description: "Find official portals, fill safely, prevent duplicate submissions"
+  default_prompt: "Use $job-application-assistant with my current resume and timeline. If I name an employer, use the cached official portal and fast-track that application; otherwise refresh due company-pool rows and build today's 20-30 company shortlist."
