@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career OS"
+  short_description: "Orchestrate the complete recruiting lifecycle"
+  default_prompt: "Use $career-os to review my recruiting priorities and next actions."

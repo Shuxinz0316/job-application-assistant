@@ -1,0 +1,28 @@
+{
+  "name": "career-os",
+  "version": "0.1.0+codex.20260813034715",
+  "description": "A local, privacy-aware operating system for adaptive career strategy, opportunity discovery, applications, interviews, offers, and recruiting analytics.",
+  "author": {
+    "name": "Shuxin Zhang"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Career OS",
+    "shortDescription": "Plan, execute, and review the complete recruiting lifecycle.",
+    "longDescription": "Career OS helps candidates define career strategy, maintain an evidence-backed role pool, select resume versions, execute applications safely, learn from recruiting outcomes, prepare interviews, compare offers, and review progress from one local data system.",
+    "developerName": "Shuxin Zhang",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Review my Career OS and tell me the highest-priority next actions.",
+      "Rank my open opportunities and explain every recommendation.",
+      "Learn from my recruiting outcomes and propose safer role-weight changes.",
+      "Generate this week's recruiting review and portfolio gaps."
+    ],
+    "brandColor": "#1F4E78"
+  }
+}

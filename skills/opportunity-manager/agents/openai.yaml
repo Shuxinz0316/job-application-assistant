@@ -1,0 +1,4 @@
+interface:
+  display_name: "Opportunity Manager"
+  short_description: "Track, score, and prioritize job opportunities"
+  default_prompt: "Use $opportunity-manager to rank my current job opportunities."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Learning"
+  short_description: "Adapt job priorities from recruiting outcomes"
+  default_prompt: "Use $career-learning to learn from my application results and propose safer target-weight changes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Offer Decision"
+  short_description: "Compare offers using explicit user priorities"
+  default_prompt: "Use $offer-decision to compare my offers transparently."

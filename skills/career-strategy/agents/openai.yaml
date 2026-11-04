@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Strategy"
+  short_description: "Define career targets and portfolio priorities"
+  default_prompt: "Use $career-strategy to define my target role portfolio."

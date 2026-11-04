@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Application Assistant"
+  short_description: "Apply safely and keep a concise Chinese tracker"
+  default_prompt: "Use $job-application-assistant with my current resume and timeline to apply through official portals safely and keep a concise Chinese application tracker."

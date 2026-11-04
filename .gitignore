@@ -8,3 +8,5 @@ application-timeline.csv
 candidate-profile.*
 *.resume.pdf
 *.transcript.pdf
+career-os.sqlite3
+career-os.sqlite3-*

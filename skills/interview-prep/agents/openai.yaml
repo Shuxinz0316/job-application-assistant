@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Prep"
+  short_description: "Prepare interviews and capture useful reflections"
+  default_prompt: "Use $interview-prep to prepare for my next interview."

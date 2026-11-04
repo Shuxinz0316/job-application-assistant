@@ -1,122 +1,160 @@
-# Job Application Assistant Skill
+# Career OS | AI 驱动的求职决策系统
 
-一个面向 Codex 的求职申请辅助 skill：从“指定公司”或“当日公司推荐”开始，协助用户查找官方招聘入口、准备在线简历字段、复核表单、一次性提交，并维护去重的投递 timeline。
+**Decision first, application second.** Career OS 是一个面向 Codex 的模块化求职插件，将职业定位、岗位发现、申请管理、面试准备、Offer 比较和求职复盘连接到同一个本地工作空间。
 
-> 当前版本：`0.8.0-alpha`。这是人机协作工具，不是无人值守的批量投递机器人。登录、验证码、隐私政策、声明、生成文本和最终提交都保留用户控制。
+项目从真实求职需求出发，由 Shuxin Zhang 提出产品方向和使用场景，并与 Codex 协作设计、实现和迭代。它为求职者提供有依据的决策支持，并在申请的关键环节保留用户控制。
+
+> 本仓库包含完整的 Career OS 插件，以及原有的独立 Job Application Assistant。当前版本为早期版本：Skill 是供 Codex 执行的工作流指令；本地 Python 引擎负责结构化记录和计算。岗位搜索与网页交互依赖当前环境可用的联网和浏览器能力，并非独立运行的全自动招聘平台。
 
 ## 它解决什么问题
 
-- 指定公司时走快速路径，只刷新目标公司，不等待 400 家公司池全量检查。
-- 每日发现时，结合当前简历、已有 timeline 和官方招聘证据，推荐最多 20–30 家尚未投递的公司。
-- 公司池覆盖中国上市公司、外企/跨国公司、独角兽/高成长公司和国央企，共 400 家种子公司。
-- 对官网字段先做差异分析，再以会话级许可收集缺失信息；不会把身份证号、家庭信息、密码或 cookie 写入公共工作簿和 timeline。
-- 生成个人介绍等主观文本后先请求用户批准；勾选声明和提交前再次确认。
-- 把提交动作限制为一次；遇到结果不明确时进入 `submission_uncertain`，先只读核验，避免重复投递。
-- 每次申请后以稳定公司 ID、职位 ID 或规范化职位 URL 更新 timeline。
+求职过程中，候选人不仅需要填写申请表，还需要判断**应该投什么、为什么投、如何分配精力，以及何时调整策略**。Career OS 将分散在简历、岗位链接、投递记录和面试笔记中的信息组织为可追踪的工作流。
 
-## 工作流
+- **决策有依据**：先确认目标、硬性条件与个人偏好，再核实岗位、解释排序和不确定性。
+- **按岗位管理**：以职位或招聘编号为单位维护机会，避免同一公司多个岗位混在一起。
+- **人机协作申请**：使用用户指定的简历和确认过的事实；生成文本、声明与最终提交均由用户控制。
+- **从结果中学习**：在有足够记录时比较岗位方向和简历版本的表现；策略调整先征求用户同意。
+- **个人数据由用户管理**：工作数据库保存在用户指定的位置，与插件文件分离。
 
-```text
-上传本次简历 + 读取 timeline
-             |
-       用户是否指定公司？
-        /              \
-       是               否
-目标公司快速检查     当日到期公司刷新
-timeline 去重        证据/资格/简历匹配
-官方入口或注册       生成 20–30 家候选
-        \              /
-          选择职位
-             |
-字段盘点 → 敏感信息许可 → 填写 → 自查 → 用户复核
-             |
-     明确确认后仅提交一次
-             |
-结果核验 → timeline 原子更新
+## 全流程 Workflow
+
+```mermaid
+flowchart LR
+    A[职业定位与简历] --> B[岗位发现与核验]
+    B --> C[筛选与优先排序]
+    C --> D[用户选择岗位]
+    D --> E[准备申请与用户复核]
+    E --> F[确认提交与记录]
+    F --> G[面试准备与复盘]
+    G --> H[Offer 比较]
+    F --> I[进度看板与每周复盘]
+    G --> I
+    H --> I
+    I --> J[基于结果提出策略调整]
+    J --> A
 ```
 
-## 安装
+1. **初始化与职业策略**：指定本地工作目录、简历版本和目标；区分硬约束、偏好与待验证假设，确定岗位方向组合。
+2. **岗位发现与核验**：按岗位记录公司、职位、地点、资格、来源、检查日期和截止时间。优先核验官方信息；缺失或不确定的事实保持待确认。
+3. **筛选与排序**：先检查硬性资格，再依据用户认可的权重和可用证据比较匹配度、发展机会等维度，解释结果和证据不足之处。
+4. **申请准备**：用户选择具体岗位并指定简历后，盘点申请字段、核对事实、准备经用户批准的文本。登录、验证码和敏感回答由用户控制。
+5. **提交与记录**：完整复核后，只有获得明确确认才提交一次。结果不明时先核验，不重复点击；已提交状态与后续招聘阶段分开记录。
+6. **面试与 Offer**：围绕真实经历准备面试并记录用户愿意保存的复盘；Offer 比较使用用户确认的条款和权重，展示缺失信息与取舍。
+7. **复盘与学习**：基于申请事件生成看板、截止日期和周报；数据不足时避免过度解读，达到条件后提出有边界的策略调整建议，由用户决定是否采纳。
 
-将 [`skill/job-application-assistant`](skill/job-application-assistant) 复制到你的 Codex skills 目录，然后重新加载 Codex：
+## 模块
+
+| Skill | 职责 | 适合的请求 |
+| --- | --- | --- |
+| [career-os](skills/career-os/SKILL.md) | 跨模块协调，初始化和检查工作空间 | “我现在求职的优先事项是什么？” |
+| [career-strategy](skills/career-strategy/SKILL.md) | 目标岗位组合、约束、权重与简历版本 | “帮我制定金融和商业分析的投递策略。” |
+| [opportunity-manager](skills/opportunity-manager/SKILL.md) | 岗位发现、官方证据、资格门槛和排序 | “筛选适合我的开放岗位并说明理由。” |
+| [job-application-assistant](skills/job-application-assistant/SKILL.md) | 申请准备、人工复核、提交核验与记录 | “准备这个岗位的申请，提交前给我确认。” |
+| [interview-prep](skills/interview-prep/SKILL.md) | 面试准备、模拟练习与复盘 | “根据岗位和我的经历准备一面。” |
+| [offer-decision](skills/offer-decision/SKILL.md) | 按用户权重比较已确认的 Offer | “比较两个 Offer 的成长、地点和薪酬。” |
+| [career-review](skills/career-review/SKILL.md) | 漏斗、截止日期、组合与周复盘 | “总结本周进展和下一步。” |
+| [career-learning](skills/career-learning/SKILL.md) | 对招聘结果进行审慎分析并提出策略建议 | “哪些方向值得增加投入？请说明样本量。” |
+
+## 实用案例
+
+以下案例改编自项目创建者的实际求职请求；为便于公开展示，使用概括性条件，不包含个人简历、申请记录或联系方式。示例展示**预期工作流**，不是实时岗位推荐，也不保证某个职位目前开放。
+
+### 案例一：寻找仍开放的国内秋招
+
+**用户请求**
+
+> 根据我的简历和已有投递记录，查找国内仍开放秋招的大型企业和外企。我关注商业分析、数据分析、研究和金融方向，请按优先级整理，并标明截止日期和官方入口。
+
+**Career OS 如何处理**
+
+1. 读取用户指定的简历、目标方向和投递记录，排除已明确不符合条件或重复申请的机会。
+2. 从企业官方招聘页面查找岗位，记录职位、地点、毕业时间要求、开放状态、截止日期、来源和核验时间。
+3. 区分“官方确认开放”“项目公告存在但具体岗位待确认”和“仅为待核验线索”。
+4. 对符合条件的岗位解释匹配原因和优先顺序；缺少职位级证据或截止日期时明确标注，不将公司池当作实时招聘事实。
+5. 用户选择岗位后，再进入申请准备。
+
+**示例输出格式**
+
+| 优先级 | 岗位 | 状态与证据 | 匹配理由 | 下一步 |
+| --- | --- | --- | --- | --- |
+| 1 | 示例企业 A · 商业分析 | 官方职位页已核验；记录检查日期和截止时间 | 职责与分析经历相关 | 核对具体资格后由用户决定是否申请 |
+| 待核验 | 示例企业 B · 管培生 | 项目公告存在，具体岗位开放状态未知 | 方向可能匹配，信息不足 | 查看官方岗位页面 |
+
+### 案例二：按岗位方向选择简历，筛选美国机会
+
+**用户请求**
+
+> 在我已登录的招聘平台上筛选与我背景相关的美国岗位，接受 remote、hybrid 或 onsite。经济咨询方向使用我指定的咨询版简历，quant 和 analyst 方向使用另一版简历。请先核对工作地点、资格和签证信息，再协助我准备申请。
+
+**Career OS 如何处理**
+
+1. 确认两个简历版本的准确文件，以及用户提供的地点、工作授权和其他限制；不会推测签证资格。
+2. 逐个岗位核验职位描述和官方申请入口，将 sponsorship 未说明的岗位标为待核实，而非视为确定支持或不支持。
+3. 推荐与岗位方向对应的简历，并在上传前确认具体文件；记录已投、未投和状态不明的岗位，避免重复申请。
+4. 对用户选中的岗位盘点表单，缺失事实向用户询问；生成回答须先获批准，用户复核后才可明确授权提交。
+5. 记录有证据的结果；无法确认提交是否成功时保留待核验状态。
+
+### 案例三：每周复盘与策略调整
+
+> “总结本周申请、面试和接下来两周的截止日期，看看我的岗位方向是否过于集中。”
+
+Career Review 汇总本周事件、当前漏斗、近期截止时间和已提交岗位组合。Career Learning 可以在记录充分时比较不同方向或简历版本的结果，并展示样本量与局限；任何权重调整都需要用户批准。空白或小样本数据不会自动变成可靠结论。
+
+## 开始使用
+
+### 前提
+
+- 可使用本地文件的 Codex 环境，以及 Python 3。
+- 在线岗位发现或网页申请需要相应的联网、浏览器和网站访问能力；具体能力取决于运行环境。
+- 如需重建公司池工作簿或运行部分 JavaScript 工作簿脚本，需要 Codex bundled workspace runtime 的 `@oai/artifact-tool`。
+
+克隆仓库后，在 Codex 中打开仓库，并根据你的 Codex 环境将此目录作为本地插件加载。插件清单位于 [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json)，所有 Skill 共同依赖仓库根目录的 `scripts/`；安装时应保留原有相对目录结构。插件加载方式取决于具体 Codex 环境。
+
+先用命令行创建一个**仓库之外**的私有运行目录（下面使用临时演示路径；实际使用请换成自己控制的位置）：
 
 ```bash
-mkdir -p "$CODEX_HOME/skills"
-cp -R skill/job-application-assistant "$CODEX_HOME/skills/"
+python3 scripts/career_os.py init /tmp/career-os-demo
+python3 scripts/career_os.py validate /tmp/career-os-demo
+python3 scripts/career_os.py dashboard /tmp/career-os-demo
+python3 scripts/career_os.py weekly-review /tmp/career-os-demo
 ```
 
-如果未设置 `CODEX_HOME`，通常可复制到 `~/.codex/skills/`。仓库中已包含可直接使用的 400 家公司池工作簿；重建工作簿或运行 URL 发现脚本需要 Codex bundled workspace runtime 中的 `@oai/artifact-tool`。
-
-典型调用：
+然后在 Codex 对话中指定运行目录和你想使用的简历，例如：
 
 ```text
-我要投递卓胜微，这是我本次使用的简历和 application-timeline.csv。
+使用 Career OS。我的工作目录是 /path/to/my-private-career-os。
+我会指定本次使用的简历，请先帮我整理目标岗位和求职约束。
 ```
 
-或：
+其他数据引擎命令可通过 `python3 scripts/career_os.py --help` 查看；每个 Skill 的说明包含相应流程与命令。
+
+## 数据、隐私与边界
+
+- 运行目录中的 SQLite 数据库是分析数据源；时间线、仪表盘和周报是生成视图。提交状态与招聘阶段分别记录，事件历史采用追加方式。
+- 简历版本记录使用用户指定的路径和哈希，不把简历全文存入数据库。不要把私人运行目录、简历或真实申请资料提交到公开仓库。
+- 不收集密码、验证码、cookie、政府证件号码等敏感信息；不绕过验证码、网站限制或招聘方考核。
+- 公司种子池及 URL 缓存仅用于发现线索，并非实时招聘信息。职位开放状态、资格、截止时间和地区范围需要重新核验。
+- 面试模块用于事前准备和事后复盘，不用于实时测评或录制面试中的代答。Offer 比较仅用于辅助决策。
+- 可用性依赖 Codex 环境、外部网站和用户授权；项目不保证岗位匹配、申请成功或获得 Offer。
+
+## 仓库结构与验证
 
 ```text
-请依据我的简历、timeline 和今天已开启的秋招，推荐今天优先投递的公司。
+.codex-plugin/                 插件清单
+skills/                        八个协作 Skill 及其参考资料和资源
+scripts/career_os.py           本地 SQLite 状态与分析引擎
+skill/job-application-assistant/ 原独立申请助手，保留兼容性
+tests/                         原申请助手回归测试
 ```
-
-## 数据与证据边界
-
-种子公司池是候选覆盖面，不等于当前招聘事实。推荐脚本只允许以下两类进入 `apply_now`：
-
-- `open` 或 `upcoming_confirmed`；
-- 当前官方证据有效、未过复核日期、通过硬性资格门槛。
-
-截至本仓库附带缓存生成时，400 家公司中有 57 个公司域名已核验，47 个 ATS 页面仅验证为“可达且身份匹配”，281 个仍未找到可信入口。ATS 候选只有在记录公司官网反向链接后才会升级为 `official_ats_verified`。外企入口还单独记录是否明确覆盖中国招聘。
-
-运行以下命令查看当前覆盖：
-
-```bash
-python3 skill/job-application-assistant/scripts/report_url_coverage.py \
-  skill/job-application-assistant/assets/company-url-cache.json
-```
-
-公开目录只是发现线索，不是官方性证明。URL 缓存不会保存 `userId`、session、推荐码或候选人跟踪参数。
-
-## 隐私与安全
-
-- 不收集或代管账号密码；用户自行输入登录信息、短信验证码和验证码。
-- 敏感信息默认只在当前调用窗口内复用，跨会话持久化必须另行明确同意并使用用户控制的私有存储。
-- 不依据人口统计或其他受保护特征进行岗位推荐。
-- 不绕过验证码、反自动化控制或网站访问限制。
-- 不在 GitHub issue、日志、timeline 或公司池中粘贴真实简历、身份证号、家庭信息、联系方式、cookies 或会话数据。
-- 提交结果不明时停止再次点击，先查看申请记录、确认页或邮件等只读证据。
-
-## 仓库结构
-
-```text
-skill/job-application-assistant/
-  SKILL.md                 核心工作流
-  agents/openai.yaml       Agent 元数据
-  assets/                  公司池、URL 缓存和模板
-  references/              数据模型、发现与安全规则
-  scripts/                 去重、推荐、URL 更新和工作簿工具
-tests/                     回归测试
-.github/workflows/ci.yml   语法与安全状态机测试
-```
-
-## 开发与验证
 
 ```bash
 python3 -m unittest discover -s tests -v
-python3 -m py_compile skill/job-application-assistant/scripts/*.py
+python3 -m py_compile scripts/career_os.py skill/job-application-assistant/scripts/*.py
 for file in skill/job-application-assistant/scripts/*.mjs; do node --check "$file"; done
 ```
 
-公司入口候选可以通过 `refresh_public_url_candidates.mjs` 从附带的策展种子和公开目录重建，再由 `discover_company_urls.mjs` 实时核验。入口修正必须附官方证据，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+当前测试主要覆盖原申请助手的推荐筛选、投递状态和部分仓库安全规则；真实招聘平台的端到端交互及完整 Career OS 模块仍需进一步验证。有关贡献、安全报告和第三方资料，参见 [CONTRIBUTING.md](CONTRIBUTING.md)、[SECURITY.md](SECURITY.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-当日推荐的数据管线是可复现的：`export_company_candidates.mjs` 从运行时工作簿导出公共公司字段，并合并一个只含 `company_id`、硬性资格、匹配分数和事实性匹配理由的非敏感 assessment CSV；`build_company_watchlist.py` 再执行证据、时效、资格和 timeline 去重门槛。未明确评估为 `hard_eligibility=pass` 的行不会进入推荐。
+## License
 
-## 路线图
-
-- 优先补齐中国上市公司、独角兽和国央企的官方招聘入口。
-- 增加更多 ATS 的表单字段适配测试。
-- 增加匿名、合成的端到端网页夹具，不使用真实候选人数据。
-- 在不牺牲最终确认和防重复规则的前提下缩短批量填表耗时。
-
-## 许可证
-
-代码与原创文档采用 [MIT License](LICENSE)。第三方公共目录和事实性 URL 的来源说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+原创代码与文档采用 [MIT License](LICENSE)。

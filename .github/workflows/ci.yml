@@ -18,11 +18,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Python tests
+      - name: Original application assistant tests
         run: python3 -m unittest discover -s tests -v
       - name: Python syntax
-        run: python3 -m py_compile skill/job-application-assistant/scripts/*.py
+        run: python3 -m py_compile scripts/career_os.py skill/job-application-assistant/scripts/*.py skills/job-application-assistant/scripts/*.py
       - name: JavaScript syntax
-        run: for file in skill/job-application-assistant/scripts/*.mjs; do node --check "$file"; done
+        run: |
+          for file in skill/job-application-assistant/scripts/*.mjs skills/job-application-assistant/scripts/*.mjs; do node --check "$file"; done
+      - name: Career OS runtime smoke test
+        run: |
+          python3 scripts/career_os.py init "$RUNNER_TEMP/career-os"
+          python3 scripts/career_os.py validate "$RUNNER_TEMP/career-os"
+          python3 scripts/career_os.py dashboard "$RUNNER_TEMP/career-os"
+          python3 scripts/career_os.py weekly-review "$RUNNER_TEMP/career-os"
       - name: Sensitive fixture guard
         run: python3 tests/test_repository_safety.py

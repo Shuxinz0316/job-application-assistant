@@ -1,0 +1,4 @@
+interface:
+  display_name: "Career Review"
+  short_description: "Review recruiting progress and weekly priorities"
+  default_prompt: "Use $career-review to summarize my recruiting week."
